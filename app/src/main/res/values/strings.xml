@@ -1,6 +1,36 @@
 <resources>
-    <string name="app_name">Homework1</string>
-    <string name="student_name">Ефимова Юлия</string>
-    <string name="student_group">11-501</string>
-    <string name="open_second_screen">перейти на второй экпан</string>
+
+    <string name="app_name">HW4</string>
+
+    <!-- Основной экран -->
+    <string name="sort">Сортировка</string>
+    <string name="my_movies">Мои фильмы</string>
+
+    <!-- Варианты сортировки -->
+    <string name="sort_alphabet">По алфавиту</string>
+    <string name="sort_id">По ID</string>
+    <string name="sort_date">По дате — сначала новые</string>
+
+    <!-- Кнопки онбординга -->
+    <string name="back">Назад</string>
+    <string name="next">Вперёд</string>
+    <string name="finish">Завершить</string>
+
+    <!-- Заголовки онбординга -->
+    <string name="onboarding_title_1">Добро пожаловать!</string>
+    <string name="onboarding_title_2">Изучайте коллекцию</string>
+    <string name="onboarding_title_3">Сортируйте как удобно</string>
+    <string name="onboarding_title_4">Ваши настройки сохраняются</string>
+    <string name="onboarding_title_5">Время смотреть кино!</string>
+
+    <!-- Описания онбординга -->
+    <string name="onboarding_description_1">Откройте для себя мир кино вместе с Кинополкой</string>
+    <string name="onboarding_description_2">Знакомьтесь с фильмами и выбирайте то, что вам по душе</string>
+    <string name="onboarding_description_3">Сортируйте фильмы по алфавиту, ID или дате выхода</string>
+    <string name="onboarding_description_4">Мы запомним выбранный способ сортировки при следующем запуске</string>
+    <string name="onboarding_description_5">Выбирайте фильм на вечер и наслаждайтесь просмотром</string>
+
+    <string name="movie_id">ID: %1$d</string>
+    <string name="movie_date">Дата добавления: %1$s</string>
+
 </resources>
